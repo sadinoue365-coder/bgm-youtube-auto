@@ -327,9 +327,9 @@
       "description",
       "title"
     ],
-    "views_7d_after": null,
+    "views_7d_after": 6,
     "ctr_7d_after": null,
-    "measured_at": null
+    "measured_at": "2026-11-29T10:09:08.401650+00:00"
   },
   {
     "video_id": "_wx8lhqy300",
@@ -341,15 +341,30 @@
       "tags",
       "description"
     ],
-    "views_7d_after": null,
+    "views_7d_after": 9,
     "ctr_7d_after": null,
-    "measured_at": null
+    "measured_at": "2026-11-29T10:09:08.401650+00:00"
   },
   {
     "video_id": "YVRystHlpG0",
     "channel": "jazz",
     "optimized_at": "2026-11-26T10:43:01.599561+00:00",
     "views_before": 5,
+    "ctr_before": null,
+    "actions": [
+      "tags",
+      "description",
+      "title"
+    ],
+    "views_7d_after": null,
+    "ctr_7d_after": null,
+    "measured_at": null
+  },
+  {
+    "video_id": "hBS3abbxC6I",
+    "channel": "sleep",
+    "optimized_at": "2026-11-29T10:09:11.038203+00:00",
+    "views_before": 4,
     "ctr_before": null,
     "actions": [
       "tags",
