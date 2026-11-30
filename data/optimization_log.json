@@ -374,5 +374,20 @@
     "views_7d_after": null,
     "ctr_7d_after": null,
     "measured_at": null
+  },
+  {
+    "video_id": "fyg0djCGjNY",
+    "channel": "jazz",
+    "optimized_at": "2026-11-30T11:25:58.883443+00:00",
+    "views_before": 3,
+    "ctr_before": null,
+    "actions": [
+      "tags",
+      "description",
+      "title"
+    ],
+    "views_7d_after": null,
+    "ctr_7d_after": null,
+    "measured_at": null
   }
 ]
