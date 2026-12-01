@@ -389,5 +389,19 @@
     "views_7d_after": null,
     "ctr_7d_after": null,
     "measured_at": null
+  },
+  {
+    "video_id": "G80gPoj5MUM",
+    "channel": "sleep",
+    "optimized_at": "2026-12-01T19:02:54.587954+00:00",
+    "views_before": 10,
+    "ctr_before": null,
+    "actions": [
+      "tags",
+      "description"
+    ],
+    "views_7d_after": null,
+    "ctr_7d_after": null,
+    "measured_at": null
   }
 ]
