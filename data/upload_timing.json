@@ -415,8 +415,8 @@
       "published_at": "2026-11-27T09:00:00+00:00",
       "day_of_week": 4,
       "hour_utc": 9,
-      "views_7d": null,
-      "measured_at": null
+      "views_7d": 20,
+      "measured_at": "2026-12-04T17:44:26.370036+00:00"
     },
     {
       "video_id": "fl2e8givR2w",
@@ -462,6 +462,14 @@
       "video_id": "6-foy27rfcE",
       "published_at": "2026-12-04T09:00:00+00:00",
       "day_of_week": 4,
+      "hour_utc": 9,
+      "views_7d": null,
+      "measured_at": null
+    },
+    {
+      "video_id": "UOOq9fp5768",
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "day_of_week": 5,
       "hour_utc": 9,
       "views_7d": null,
       "measured_at": null
