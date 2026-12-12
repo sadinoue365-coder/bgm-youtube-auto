@@ -414,9 +414,9 @@
       "tags",
       "description"
     ],
-    "views_7d_after": null,
+    "views_7d_after": 36,
     "ctr_7d_after": null,
-    "measured_at": null
+    "measured_at": "2026-12-12T16:46:59.576817+00:00"
   },
   {
     "video_id": "ITGUFIMu-QE",
@@ -500,6 +500,21 @@
     "actions": [
       "tags",
       "description"
+    ],
+    "views_7d_after": null,
+    "ctr_7d_after": null,
+    "measured_at": null
+  },
+  {
+    "video_id": "LUl6QhzS3SU",
+    "channel": "sleep",
+    "optimized_at": "2026-12-12T16:47:03.939891+00:00",
+    "views_before": 8,
+    "ctr_before": null,
+    "actions": [
+      "tags",
+      "description",
+      "title"
     ],
     "views_7d_after": null,
     "ctr_7d_after": null,
