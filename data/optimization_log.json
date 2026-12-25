@@ -589,9 +589,9 @@
       "description",
       "title"
     ],
-    "views_7d_after": null,
+    "views_7d_after": 10,
     "ctr_7d_after": null,
-    "measured_at": null
+    "measured_at": "2026-12-25T08:51:54.185437+00:00"
   },
   {
     "video_id": "pLx9P5WHoYs",
@@ -604,9 +604,9 @@
       "description",
       "title"
     ],
-    "views_7d_after": null,
+    "views_7d_after": 5,
     "ctr_7d_after": null,
-    "measured_at": null
+    "measured_at": "2026-12-25T08:51:54.185437+00:00"
   },
   {
     "video_id": "_TlcBGsuUG8",
@@ -686,6 +686,20 @@
     "channel": "sleep",
     "optimized_at": "2026-12-22T08:42:36.175394+00:00",
     "views_before": 9,
+    "ctr_before": null,
+    "actions": [
+      "tags",
+      "description"
+    ],
+    "views_7d_after": null,
+    "ctr_7d_after": null,
+    "measured_at": null
+  },
+  {
+    "video_id": "cHsL8o_jGVU",
+    "channel": "cafe",
+    "optimized_at": "2026-12-25T08:51:58.634858+00:00",
+    "views_before": 11,
     "ctr_before": null,
     "actions": [
       "tags",
