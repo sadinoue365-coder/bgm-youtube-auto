@@ -618,9 +618,9 @@
       "tags",
       "description"
     ],
-    "views_7d_after": null,
+    "views_7d_after": 17,
     "ctr_7d_after": null,
-    "measured_at": null
+    "measured_at": "2026-12-26T08:29:34.114577+00:00"
   },
   {
     "video_id": "i0y8FY9omUU",
@@ -704,6 +704,21 @@
     "actions": [
       "tags",
       "description"
+    ],
+    "views_7d_after": null,
+    "ctr_7d_after": null,
+    "measured_at": null
+  },
+  {
+    "video_id": "1zqZPkbF6k4",
+    "channel": "jazz",
+    "optimized_at": "2026-12-26T08:29:35.985392+00:00",
+    "views_before": 7,
+    "ctr_before": null,
+    "actions": [
+      "tags",
+      "description",
+      "title"
     ],
     "views_7d_after": null,
     "ctr_7d_after": null,
