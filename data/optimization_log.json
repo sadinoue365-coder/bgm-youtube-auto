@@ -633,9 +633,9 @@
       "description",
       "title"
     ],
-    "views_7d_after": null,
+    "views_7d_after": 4,
     "ctr_7d_after": null,
-    "measured_at": null
+    "measured_at": "2026-12-27T08:36:38.526663+00:00"
   },
   {
     "video_id": "OFbk3CiB8lg",
@@ -648,9 +648,9 @@
       "description",
       "title"
     ],
-    "views_7d_after": null,
+    "views_7d_after": 2,
     "ctr_7d_after": null,
-    "measured_at": null
+    "measured_at": "2026-12-27T08:36:38.526663+00:00"
   },
   {
     "video_id": "5qtw2kGcLGk",
@@ -719,6 +719,20 @@
       "tags",
       "description",
       "title"
+    ],
+    "views_7d_after": null,
+    "ctr_7d_after": null,
+    "measured_at": null
+  },
+  {
+    "video_id": "tL9bKBMByU0",
+    "channel": "sleep",
+    "optimized_at": "2026-12-27T08:36:41.657897+00:00",
+    "views_before": 13,
+    "ctr_before": null,
+    "actions": [
+      "tags",
+      "description"
     ],
     "views_7d_after": null,
     "ctr_7d_after": null,
