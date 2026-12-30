@@ -737,5 +737,34 @@
     "views_7d_after": null,
     "ctr_7d_after": null,
     "measured_at": null
+  },
+  {
+    "video_id": "oL3HYylBRmo",
+    "channel": "jazz",
+    "optimized_at": "2026-12-30T09:12:43.416490+00:00",
+    "views_before": 0,
+    "ctr_before": null,
+    "actions": [
+      "tags",
+      "description",
+      "title"
+    ],
+    "views_7d_after": null,
+    "ctr_7d_after": null,
+    "measured_at": null
+  },
+  {
+    "video_id": "pC9b0KbhNhQ",
+    "channel": "cafe",
+    "optimized_at": "2026-12-30T09:12:47.107498+00:00",
+    "views_before": 5,
+    "ctr_before": null,
+    "actions": [
+      "tags",
+      "description"
+    ],
+    "views_7d_after": null,
+    "ctr_7d_after": null,
+    "measured_at": null
   }
 ]
